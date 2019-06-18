@@ -3,7 +3,7 @@ LaTeX, like many other tools originally devised in academia on the UNIX platform
 
 The ACBL convention card is a complicated page, with lots of checkboxes and explanation lines in odd places.
 
-Many computer editors have been made for people to fill out this card, all with problems.  Anything involving MS Word will utterly b0rk the formatting if you put in one space too many, for instance (and who knows what Star/Open/LibreOffice will do to it).  Most other editors have been dead in advances for over a decade.
+Many computer editors have been made for people to fill out this card, all with problems.  Anything involving MS Word will utterly b0rk the formatting if you put in one space too many, for instance (and who knows what Star/Open/LibreOffice will do to it).  Most other editors have been abandoned for over a decade.
 
 So, is the best solution combining ACBL with LaTeX?  Maybe.  And that's what GRB did.
 
