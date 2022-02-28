@@ -38,7 +38,7 @@ I would be very happy to build one of these for you; less happy to maintain it t
   - for card selection, put the *number* of the card led if not default. For example, `\newcommand{\KJTx}{3}` means you lead the T from KJTx.  Multiple selections are supported, see the header.
   - If text lines look too high or too low, two commands can help:
     1. `\pfix` should be appended to any line of text with descenders: 'g', 'j', 'p', 'q', 'y'.
-    1. `\xfix` should be appended to any line of text that is pure lowercase, with neither ascenders ('b', 'd', 'l', ...) nor numbers, 
+    1. `\xfix` should be appended to any line of text that is pure lowercase, with neither ascenders ('b', 'd', 'l', ...) nor numbers.  Note: text that is just suit symbols, or \rh + \s, need \xfix.
   - `\hspace{}` can be used to pull or push text to fit the line underneath.
 4. Fill in the information in each textbox just as you would on the card.  The comments on what means what are relatively straightforward, but it's still helpful to have a card handy to follow along.
 1. Uncomment the checkboxes you want to have checked.  Again, the comments are helpful, and the checkboxes are in order L->R as well as abbreviated sanely.  Still handy to have a real card.
