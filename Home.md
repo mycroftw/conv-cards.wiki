@@ -13,12 +13,15 @@ Convention cards change over time as partners refine their agreements.  Keeping 
 
 ## Legal nonsense
 
-I did not create the .sty package file or the template (although I have cleaned them up significantly). They are copyright Gordon R. Bower as mentioned in the files.  Instances of the template that are real cards are under my copyright.  
+The original, 2000-era card style file and templates are copyright Gordon R. Bower as mentioned in the files.  The 2022-era rewrite uses the basic functions (for card circling, checkboxes, etc.) - used by permission, but is a complete rewrite, and is copyright 2022 Michael Farebrother.  All real cards are mine.  
 
 - Everything in the orig folder should be (apart from whitespace) exactly like they are at [Gordon's site.](https://taigabridge.net/latex/grbcce.htm)  
 - Everything in the template folder are the changes that I use (mostly spelling and formatting fixes, but automatic red diamonds and hearts.  Oh, and I put a baseline in that provides the date of the card and "made with GRBCCE and LaTeX" advertising).
 - Everything in the main folder should be sources and pdfs of my various partnerships.
 - gbrccemf.sty in the main folder tweaks the card itself for South African Texas transfers (Alertable 4C -> hearts, 4D -> spades instead of Announceable 4D -> hearts, 4H -> spades).  Since one of my main partnerships uses SATexas, it's worth fixing it just for me.
+- grbcce2022 and the latex_cc_template2022.tex are the new era card (still imperfect as of April 2022).
+
+Use of the PDF files for any bridge-related purpose (especially by my opponents) is granted.  Use of the template and tex files to create your own cards is not only granted, but encouraged.
 
 I would be very happy to build one of these for you; less happy to maintain it through 14 changes a year, every year.  Talk to me.
 
@@ -30,12 +33,12 @@ I would be very happy to build one of these for you; less happy to maintain it t
   - do not delete/comment out `\newcommand`s.  You can leave them empty.
   - do comment out (you can delete, but if you want to check them later...) unchecked checkboxes.
   - suits are `\c, \d, \h, \s`.  You may need to escape the next character, for instance: `(through 2 \c\)`.
-  - you can use `\rd` and `\rh` for red diamond and red heart, respectively.
+  - you can use `\rd` and `\rh` for red diamond and red heart, and \bc and \bs for black club and spade.
   - Override standard formatting of text with:
     1. `\redreg{}` and `\redbold{}` for alertable/ **bold alertable** text
     1. `\bluereg{}` and `\bluebold{}` for announceable/ **bold announceable** text
-    1. `\regtext{}` and `\boldtext{}` for non-alertable/ **bold non-alertable** text (in places where the default is alertable).
-  - for card selection, put the *number* of the card led if not default. For example, `\newcommand{\KJTx}{3}` means you lead the T from KJTx.  Multiple selections are supported, see the header.
+    1. `\regtext{}` and `\boldtext{}` for non-alertable/ **bold non-alertable** text (in places where the default is alertable).  `\regbold{}` is an alias for `\boldtext{}` because I always forget.
+  - for card selection in the lead sections, put the *number* of the card led if not default. For example, `\newcommand{\KJTx}{3}` means you lead the T from KJTx.  Multiple selections are supported, see the header.
   - If text lines look too high or too low, two commands can help:
     1. `\pfix` should be appended to any line of text with descenders: 'g', 'j', 'p', 'q', 'y'.
     1. `\xfix` should be appended to any line of text that is pure lowercase, with neither ascenders ('b', 'd', 'l', ...) nor numbers.  Note: text that is just suit symbols, or `\rh + \s`, need `\xfix`.
