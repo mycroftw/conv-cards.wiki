@@ -33,7 +33,7 @@ I would be very happy to build one of these for you; less happy to maintain it t
   - do not delete/comment out `\newcommand`s.  You can leave them empty.
   - do comment out (you can delete, but if you want to check them later...) unchecked checkboxes.
   - suits are `\c, \d, \h, \s`.  You may need to escape the next character, for instance: `(through 2 \c\)`.
-  - you can use `\rd` and `\rh` for red diamond and red heart, and \bc and \bs for black club and spade.
+  - you can use `\rd` and `\rh` for red diamond and red heart, and `\bc` and `\bs` for black club and spade.
   - Override standard formatting of text with:
     1. `\redreg{}` and `\redbold{}` for alertable/ **bold alertable** text
     1. `\bluereg{}` and `\bluebold{}` for announceable/ **bold announceable** text
