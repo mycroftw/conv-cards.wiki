@@ -21,7 +21,7 @@ The original, 2000-era card style file and templates are copyright Gordon R. Bow
 - gbrccemf.sty in the main folder tweaks the card itself for South African Texas transfers (Alertable 4C -> hearts, 4D -> spades instead of Announceable 4D -> hearts, 4H -> spades).  Since one of my main partnerships uses SATexas, it's worth fixing it just for me.
 - grbcce2022 and the latex_cc_template2022.tex are the new era card (still imperfect as of April 2022).
 
-Use of the PDF files for any bridge-related purpose (especially by my opponents) is granted.  Use of the template and tex files to create your own cards is not only granted, but encouraged.
+Use of the PDF files for any bridge-related purpose (especially by my opponents) is granted.  The source files are released under GPL v3 (including Gordon's original files - by permission).
 
 I would be very happy to build one of these for you; less happy to maintain it through 14 changes a year, every year.  Talk to me.
 
