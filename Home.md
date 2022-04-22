@@ -13,7 +13,7 @@ Convention cards change over time as partners refine their agreements.  Keeping 
 
 ## Legal nonsense
 
-The original, 2000-era card style file and templates are copyright Gordon R. Bower as mentioned in the files.  The 2022-era rewrite uses the basic functions (for card circling, checkboxes, etc.) - used by permission, but is a complete rewrite, and is copyright 2022 Michael Farebrother.  All real cards are mine.  
+The original, 2000-era card style file and templates are copyright Gordon R. Bower as mentioned in the files.  The 2022-era rewrite uses the basic functions (for card circling, checkboxes, etc.) - used by permission, but is a complete rewrite, and is copyright 2022 Michael Farebrother.  All real cards are mine.
 
 - Everything in the orig folder should be (apart from whitespace) exactly like they are at [Gordon's site.](https://taigabridge.net/latex/grbcce.htm)  
 - Everything in the template folder are the changes that I use (mostly spelling and formatting fixes, but automatic red diamonds and hearts.  Oh, and I put a baseline in that provides the date of the card and "made with GRBCCE and LaTeX" advertising).
@@ -21,12 +21,11 @@ The original, 2000-era card style file and templates are copyright Gordon R. Bow
 - gbrccemf.sty in the main folder tweaks the card itself for South African Texas transfers (Alertable 4C -> hearts, 4D -> spades instead of Announceable 4D -> hearts, 4H -> spades).  Since one of my main partnerships uses SATexas, it's worth fixing it just for me.
 - grbcce2022 and the latex_cc_template2022.tex are the new era card (still imperfect as of April 2022).
 
-The contents of the `template` folder (style files, templates and examples) are released under GPL v3.  
+The contents of the `template` folder (style files, templates and examples) are available for use, and modification for any purpose you choose, provided modifications are clearly marked.
 
 Use of the PDF files for any bridge-related purpose (especially by my opponents) is granted.
 
-Use of the tex files as examples for your own cards is fine, provided my and my partners' names are removed.  Please do not create modified versions of these cards and purport them as mine.
-
+Use of the tex files as examples for your own cards is fine, provided my and my partners' names are removed.  You are not allowed to misrepresent what my and my partners play for any purpose whatever.
 
 I would be very happy to build one of these for you; less happy to maintain it through 14 changes a year, every year.  Talk to me.
 
