@@ -46,7 +46,7 @@ I have made several minor changes to the card because I think they're better.  T
 2. You can choose to have user text in serif font.  I find that without the guidelines, what is "card" and what is "filled-in" can be mildly confusing if the fonts are the same.  The default is "same font if guide lines, serif if no guide lines", but choose which format you want.
 3. The Name header is tweaked, allowing ACBL Numbers to be added.
 4. Suits are naturally coloured, even in "transfer sections".
-4. for 1&clubs; and 1&diamonds; sections, I've inverted the "style" line and the "Resp:" line.  It makes more sense to my reading.
+4. for 1&clubs; and 1&diams; sections, I've inverted the "style" line and the "Resp:" line.  It makes more sense to my reading.
 5. The 1NT header line is very cluttered, and if you don't play multiple 1NT ranges, wastes a lot of space.  So:
   - if there's only one range, the rest of the line is converted into a text entry field for "Style", where you can put things like if you open with singletons, or shape expectations, or upgrade philosophy.
   - if there's two ranges, I've replaced "Seat/vul" with "If:" to give more space; I've changed "Same Resp Y N" into a checkbox and (small) text line.
