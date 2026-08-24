@@ -17,7 +17,9 @@ The style file is released CC-BY-SA.  Use it, tweak it to your heart's content, 
 
 The example and template are released as CC-BY.  Not enforcing a Share-Alike because filled-in templates, the whole point behind doing this, should be private, and the PDF's created from the templates **are yours**.
 
-I would be happy to make one for you.  I am less happy to follow it through a dozen system changes a year...
+I would be happy to make a card for you.  I am less happy to follow it through a dozen system changes a year...
+
+Upgrades are done with Python scripts.  They are released GPL3.
 
 ## How to use
 
@@ -33,6 +35,8 @@ I would be happy to make one for you.  I am less happy to follow it through a do
     1. `\bluereg{}` and `\bluebold{}` for announceable/ **bold announceable** text
     1. `\regtext{}` and `\boldtext{}` for non-alertable/ **bold non-alertable** text (in places where the default is alertable). 
   - for card selection in the lead sections, put the *number* of the card led if not default. For example, `\newcommand{\KJTx}{3}` means you lead the T from KJTx.  Multiple selections are supported, see the header.
+  - for signals, you have two options: you can check the box that is your default, or you can put numbers in the "rank" commands, which will
+put those numbers in the boxes.  Again, see the comments at the top of that section.
   - `\hspace{}` can be used to pull or push text to fit the line underneath.
 4. Fill in the information in each textbox just as you would on the card.  The comments on what means what are relatively straightforward, but it's still helpful to have a card handy to follow along.  The order is "right side, top to bottom, then left side, left to right, top to bottom."
 1. Uncomment the checkboxes you want to have checked.  Again, the comments are helpful, and the checkboxes are in order L->R as well as abbreviated sanely.  Still handy to have a real card.
@@ -57,3 +61,24 @@ I have made several minor changes to the card because I think they're better.  T
 ## Enjoy!
 
 I realize that LaTeX is a bit of a jump to get on, especially if you haven't done any programming.  But this really is 90% "fill in the blanks" and "remove `%` comment symbols", and learning how to make the silly thing.  It really is almost faster for me to make a card in the template than it is to fill it out by hand.  I would like to encourage anyone who thinks they can learn this thing to try it at least once.
+
+## Upgrade scripts
+
+As errors and "would be nice"s get added or fixed, cards already created may break or not get those "would be nice"s.  So there are a series of upgrade scripts in the `upgrade` folder.  These are intended to be run on your cards, **in order**, to bring them up to the current standard.  Don't worry about "what version was this card created on" - if the upgrade already exists, the upgrade script will notice and bail out. You have to have Python installed on your computer - I assume if you can install LaTeX, you can install Python.
+
+All the upgrade scripts have the same run pattern:
+- `python upgrade_[old]-[new].py --help` to get usage and "what it does" information;
+- `python upgrade_[old]-[new].py [file] ([file] [file]...)` to upgrade one or multiple cards;
+- `python upgrade_[old]-[new].py [directory]` to upgrade every card in the directory.
+
+Note that the upgrader is *paranoid* and *fail-early*: 
+1. if it thinks the card has already been upgraded, it will bail out;
+2. if it is asked to do N operations and less than N report successful, 
+   it will make no changes to the card whatsoever;
+3. if it fails on one card, it *stops* and does not try the rest of the list/directory.
+    - Note that because some cards may have been upgraded before the failure occurred, 
+      re-running the complete list or directory will fail (see 1.)
+4. it will create a `backup` directory and put the previous version of the card in there,
+   even if it thinks it's succeeded.
+    - Note: You can copy the backed up originals of any succeeded cards back in, 
+      effectively "downgrading" them, to avoid the re-run issue in 3.
